@@ -225,6 +225,8 @@ release/
 src-tauri/gen/
 src/assets/fonts/.download/
 src/assets/fonts/oppo/
+macos-native/build/
+macos-native/.build/
 *.log
 .DS_Store
 Thumbs.db
